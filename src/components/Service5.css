@@ -1,0 +1,25 @@
+.team-card {
+  border-radius: 15px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.team-card:hover {
+  transform: translateY(-5px);
+}
+
+
+.team-img {
+  width: 100%;
+  height: 280px; 
+  object-fit: cover; 
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+}
+
+
+@media (max-width: 768px) {
+  .team-img {
+    height: 220px;
+  }
+}

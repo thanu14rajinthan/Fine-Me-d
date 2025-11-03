@@ -1,0 +1,100 @@
+/* ✅ Newsletter Section */
+.newsletter-section {
+  position: relative;
+  background: #207a77;
+  width: 60%; 
+  margin: 0 auto;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+
+  /* overlap footer slightly */
+  margin-top: -60px; 
+  z-index: 10;
+}
+
+.newsletter-section h2,
+.newsletter-section p {
+  color: #fff;
+}
+
+.newsletter-input {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 60%;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.newsletter-input .form-control {
+  border: none;
+  border-radius: 0;
+  padding: 10px 15px;
+}
+
+.newsletter-input .btn {
+  border-radius: 0;
+  padding: 10px 20px;
+  background: #ffc107;
+  border: none;
+  color: #000;
+  font-weight: 600;
+}
+
+/* ✅ Footer Section */
+.footer-main {
+  background-color: #0d0d0d;
+  color: #ccc;
+  padding-top: 120px; 
+}
+
+.footer-links li {
+  margin-bottom: 6px;
+  transition: color 0.3s ease;
+}
+
+.footer-links li:hover {
+  color: #ffc107;
+  cursor: pointer;
+}
+
+.footer-post-img {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+/* ✅ Footer Bottom Bar */
+.footer-bottom {
+  background-color: #1a1a1a;
+  color: #fff;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 14px;
+}
+
+/* ✅ Responsive Design */
+@media (max-width: 768px) {
+  .newsletter-section {
+    width: 90%;
+    margin-top: -40px;
+    padding: 30px;
+  }
+
+  .newsletter-input {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .newsletter-input .form-control,
+  .newsletter-input .btn {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .footer-main .col-md-3 {
+    text-align: center;
+  }
+}
